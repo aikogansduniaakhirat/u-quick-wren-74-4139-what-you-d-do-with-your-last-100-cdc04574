@@ -1,0 +1,11 @@
+{
+  "name": "u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one line to /output/entry.txt: what the entrant does with their last $100 \u2014 a domain for a business that never gets hosted past one year.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
